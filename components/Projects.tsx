@@ -9,8 +9,8 @@ const projects = [
     emoji: "🍳",
     tagline: "Food & Fitness AI Coach",
     description:
-      "Multi-agent AI platform with 9 specialized subagents and 27 tools for cooking, nutrition tracking, and fitness management. Features GPT-4 Vision for meal photo analysis, pantry management, and RAG-powered recipe guidance.",
-    tags: ["Next.js 15", "AI SDK 5", "GPT-4o", "Supabase", "RAG", "Multi-Agent"],
+      "Full-stack AI health platform with 9 specialized agents and 27 function-calling tools for cooking, nutrition tracking, and fitness. Turns meal photos into structured nutrition data with confidence scores, asks for confirmation before AI actions write to the database, and runs agents in parallel to cut latency by over 90%.",
+    tags: ["Next.js 16", "AI SDK 7", "Claude", "Supabase", "RAG", "Multi-Agent"],
     accentColor: "#ff6b35",
     glowClass: "glow-orange",
     gradientClass: "gradient-green-orange",
@@ -23,13 +23,50 @@ const projects = [
     emoji: "⚽",
     tagline: "AI Sports Betting Advisor",
     description:
-      "Three-agent AI platform for sports betting analysis: a web-search advisor, a RAG-powered knowledge assistant, and a Firecrawl MCP web-scraping agent. Real-time odds analysis with reasoning tokens.",
-    tags: ["Next.js 15", "AI SDK 5", "GPT-5", "Vectorize", "MCP", "RAG"],
+      "Multi-agent sports analysis app that combines RAG over a vector database with real-time web data through Firecrawl MCP. An orchestrator routes questions to sport-specific agents, with streaming responses and execution tracing for each agent's steps.",
+    tags: ["Next.js 16", "AI SDK 7", "Claude", "Vectorize", "MCP", "RAG"],
     accentColor: "#00d4ff",
     glowClass: "glow-blue",
     gradientClass: "gradient-blue-pink",
     github: "https://github.com/stevenhuang8/DegenGPT",
     live: "https://degen-gpt.vercel.app/",
+  },
+  {
+    title: "The Predictorizer",
+    emoji: "📈",
+    tagline: "Economic Forecasting & ML",
+    description:
+      "ETL pipelines and ML models on 16 FRED/ALFRED series with 41 engineered features, data versioning, and walk-forward backtesting to prevent look-ahead bias. Compares ARIMA, ETS, and LightGBM; the Fed-decision classifier scored a 0.239 Brier score across 173 FOMC meetings vs. 0.331 for the persistence baseline.",
+    tags: ["Python", "LightGBM", "scikit-learn", "PostgreSQL", "Next.js", "Backtesting"],
+    accentColor: "#00ff87",
+    glowClass: "glow-green",
+    gradientClass: "gradient-yellow-green",
+    github: "https://github.com/stevenhuang8/the_predictorizer",
+  },
+  {
+    title: "podTok",
+    emoji: "🎧",
+    tagline: "Hands-Free Audio Feed for the Car",
+    description:
+      "An audio-only feed for driving. Podcasts are transcribed, cut into 3 to 15 minute segments at topic shifts with Claude, and ranked for each listener using pgvector embeddings. A React Native app steered by steering-wheel buttons and voice, backed by FastAPI services and ingestion workers.",
+    tags: ["React Native", "FastAPI", "Python", "pgvector", "Claude API", "Redis"],
+    accentColor: "#ff2d78",
+    glowClass: "glow-pink",
+    gradientClass: "gradient-blue-pink",
+    github: "https://github.com/stevenhuang8/podTok",
+  },
+  {
+    title: "Grind",
+    emoji: "⚔️",
+    tagline: "Job Search RPG",
+    description:
+      "A gamified job tracker that turns the job hunt into an RPG campaign. Supabase auth, a drag-and-drop Kanban board with optimistic updates, Claude-powered status reactions, and LaunchDarkly feature flags. A Chrome MV3 extension captures jobs in one click from LinkedIn, Greenhouse, Lever, and other ATS platforms.",
+    tags: ["Next.js", "TypeScript", "Supabase", "Claude API", "Chrome Extension", "LaunchDarkly"],
+    accentColor: "#dc2626",
+    glowClass: "glow-red",
+    gradientClass: "gradient-red-gold",
+    github: "https://github.com/stevenhuang8/the_grind",
+    live: "https://the-grinder.vercel.app/login?ref=recruiter",
   },
   {
     title: "Flaskr",
@@ -43,19 +80,6 @@ const projects = [
     gradientClass: "gradient-yellow-green",
     github: "https://github.com/stevenhuang8/CRUD_Flask",
     live: "https://crud-flask-sljn.onrender.com/",
-  },
-  {
-    title: "Grind",
-    emoji: "⚔️",
-    tagline: "Job Search RPG",
-    description:
-      "A gamified job search tracker that reframes the job hunt as an RPG campaign. Applications earn XP, rejections are 'bosses defeated,' and a Chrome extension captures job postings in one click. Features a drag-and-drop Kanban board and AI-generated status reactions.",
-    tags: ["Next.js", "TypeScript", "Supabase", "Claude API", "Chrome Extension", "LaunchDarkly"],
-    accentColor: "#dc2626",
-    glowClass: "glow-red",
-    gradientClass: "gradient-red-gold",
-    github: "https://github.com/stevenhuang8/the_grind",
-    live: "https://the-grinder.vercel.app/login?ref=recruiter",
   },
 ];
 
@@ -77,7 +101,7 @@ export default function Projects() {
             Projects<span className="text-[var(--neon-orange)]">.</span>
           </h2>
           <p className="text-[var(--text-muted)] mt-3 max-w-xl">
-            Hover the cards to flip and see details. Each project lives at the intersection of AI, sports, food, or gaming.
+            Hover the cards to flip and see details. Each project pairs AI with something I care about: sports, food, gaming, markets, and more.
           </p>
         </motion.div>
 

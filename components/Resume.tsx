@@ -5,24 +5,26 @@ import { Download } from "lucide-react";
 
 const experience = [
   {
-    role: "Engineer Intern",
-    company: "Wistron Neweb Corporation",
-    period: "Aug 2022 — Dec 2022",
+    role: "AI Engineer (Contract)",
+    company: "DiversyFund",
+    period: "Nov 2026 — Present",
     bullets: [
-      "Installed and configured a Linux-hosted MediaWiki system with SQL database support, supporting user authentication, data persistence, and system reliability",
-      "Troubleshot configuration and integration issues across OS, database, and application layers to ensure stable system operation",
-      "Collaborated with engineers to understand system requirements and improve reliability of internal tools",
+      "Own the full software development lifecycle for features on a pre-launch, multi-tenant SaaS platform for real estate investing, with 50+ pull requests merged through CI/CD in the first month",
+      "Built a retrieval-grounded assistant for investor questions with sentence-level citations, hallucination guardrails, and human-in-the-loop escalation; its eval suite passes 30/30 questions and 21/21 adversarial cases on a stub model, ahead of live LLM integration",
+      "Built a four-step investor checkout and its REST APIs with multi-signer support and an e-signature and webhook integration, and fixed a race condition that let two devices sign duplicate investments",
+      "Scaled an agentic development workflow from 3 to 12 parallel Claude Code agents in sandboxed environments, with automated Codex code review and a risk-based review policy to control token cost",
     ],
-    color: "var(--neon-yellow)",
+    color: "var(--neon-green)",
   },
   {
-    role: "Full-Stack Developer",
-    company: "Projects & Learning",
-    period: "Dec 2024 — Jan 2025",
+    role: "Software Engineer",
+    company: "InvigMarketing",
+    period: "Oct 2025 — Dec 2026",
     bullets: [
-      "Built Flaskr CRUD blog app with Flask, SQLite, Jinja2 templating, and auth",
-      "Developed stevebnb2 housing application with full CRUD and user flows",
-      "Gained proficiency in Python, REST APIs, and relational databases",
+      "Designed and shipped a full-stack AI health platform (Next.js, OpenAI API, Supabase) with 9 specialized agents and 27 function-calling tools, owning architecture from UI to backend services and data pipelines",
+      "Integrated multimodal GPT-4 Vision to turn meal photos into structured outputs with confidence scores, with user confirmation before AI actions write to PostgreSQL",
+      "Modeled a 15+ table PostgreSQL schema with Row Level Security and standardized 20+ reusable React components and data-fetching patterns",
+      "Moved agent orchestration from sequential to parallel execution, cutting latency by over 90%, from minutes to seconds",
     ],
     color: "var(--neon-orange)",
   },
@@ -38,16 +40,14 @@ const experience = [
     color: "var(--neon-pink)",
   },
   {
-    role: "AI Engineer",
-    company: "Independent",
-    period: "2025 — Present",
+    role: "Engineer Intern",
+    company: "Wistron NeWeb Corporation",
+    period: "Aug 2022 — Dec 2022",
     bullets: [
-      "Built FF15: multi-agent AI food & fitness platform with 9 subagents and 27 tools",
-      "Built DegenGPT: sports betting AI with RAG, web search, and MCP integrations",
-      "Built Grind: gamified job search tracker with a Kanban board, XP/leveling system, and a Chrome extension for one-click job capture",
-      "Shipped production Next.js 15 apps with AI SDK 5, Supabase, and GPT-4o",
+      "Developed an internal documentation platform with user authentication and structured data storage, gathering requirements from cross-functional engineering and operations stakeholders",
+      "Diagnosed and resolved issues across operating system, database, and application layers through root-cause analysis and debugging",
     ],
-    color: "var(--neon-green)",
+    color: "var(--neon-yellow)",
   },
 ];
 

@@ -3,9 +3,9 @@
 import { motion } from "framer-motion";
 
 const stats = [
-  { label: "Projects Shipped", value: "4+", color: "var(--neon-green)" },
+  { label: "Projects Shipped", value: "6+", color: "var(--neon-green)" },
   { label: "AI Agents Built", value: "15+", color: "var(--neon-orange)" },
-{ label: "Goals Scored", value: "999+", color: "var(--neon-blue)" },
+  { label: "Goals Scored", value: "999+", color: "var(--neon-blue)" },
   { label: "Knives Unboxed (CS)", value: "1", color: "var(--neon-pink)" },
 ];
 
@@ -13,32 +13,37 @@ const skills = [
   {
     category: "Languages",
     color: "var(--neon-green)",
-    items: ["JavaScript", "TypeScript", "Python", "Java", "SQL", "HTML", "CSS"],
+    items: ["Python", "TypeScript", "JavaScript", "SQL", "Java", "HTML", "CSS"],
+  },
+  {
+    category: "AI",
+    color: "var(--neon-pink)",
+    items: ["LLMs", "Multi-Agent Orchestration", "RAG", "Embeddings", "Vector Databases", "LLM Evals", "Guardrails", "Function Calling", "MCP", "Claude API", "OpenAI API", "LangChain"],
+  },
+  {
+    category: "ML & Data",
+    color: "var(--neon-yellow)",
+    items: ["Machine Learning", "Feature Engineering", "Time-Series Forecasting", "ETL", "pandas", "scikit-learn", "LightGBM", "SHAP"],
   },
   {
     category: "Frontend",
     color: "var(--neon-blue)",
-    items: ["React", "Next.js", "Tailwind", "Supabase Auth", "Client/Server Components"],
+    items: ["React", "Next.js", "React Native", "Tailwind CSS", "shadcn/ui", "Framer Motion", "Chrome Extensions"],
   },
   {
     category: "Backend",
     color: "var(--neon-orange)",
-    items: ["Node.js", "Supabase (Postgres)", "REST APIs", "Django", "SQL"],
-  },
-  {
-    category: "AI & Data",
-    color: "var(--neon-pink)",
-    items: ["Vectorize", "LangChain", "RAG", "GPT-4 Vision", "GPT-5", "Multi-Agent Systems"],
+    items: ["Node.js", "FastAPI", "PostgreSQL", "Supabase", "SQLite", "Django", "REST APIs", "Webhooks"],
   },
   {
     category: "Tools",
-    color: "var(--neon-yellow)",
-    items: ["Git", "Linux", "Firecrawl MCP", "Docker", "VS Code"],
+    color: "var(--neon-green)",
+    items: ["Git", "GitHub Actions", "Docker", "Linux", "Playwright", "pytest", "LaunchDarkly", "Claude Code", "Codex"],
   },
   {
     category: "Concepts",
-    color: "var(--neon-green)",
-    items: ["Full-Stack Development", "API Design", "Data Modeling", "Observability", "Testing", "Agile", "Scrum"],
+    color: "var(--neon-blue)",
+    items: ["System Design", "CI/CD", "Data Modeling", "Observability", "Testing", "Agile", "Scrum"],
   },
 ];
 
@@ -87,8 +92,9 @@ export default function About() {
                 or hunting for the next best meal.
               </p>
               <p className="text-[var(--text-muted)] text-sm leading-relaxed">
-                I specialize in multi-agent architectures, RAG systems, and full-stack Next.js apps
-                with the Vercel AI SDK. I love shipping fast and iterating faster.
+                Right now I&apos;m an AI engineer at DiversyFund, building retrieval-grounded assistants,
+                evals, and the APIs behind a real estate investing platform. I specialize in multi-agent
+                systems, RAG, and full-stack Next.js apps, and I love shipping fast and iterating faster.
               </p>
             </motion.div>
 
